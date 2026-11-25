@@ -9,6 +9,8 @@ import { ReadingTab } from './pages/ReadingTab/ReadingTab'
 import { GrammarTab } from './pages/GrammarTab/GrammarTab'
 import { QuizTab } from './pages/QuizTab/QuizTab'
 import { AdminPage } from './pages/Admin/AdminPage'
+import { TopdownPage } from './pages/Topdown/TopdownPage'
+import { TopdownTeacherPage } from './pages/Topdown/TopdownTeacherPage'
 
 function AppLayout() {
   return (
@@ -46,6 +48,30 @@ function AppRoutes() {
   return (
     <Routes>
       <Route path="/login" element={<RedirectIfAuthed />} />
+      {/*
+        9과 탑다운 읽기 활동: 기존 챕터 흐름(AppLayout의 헤더/하단탭/과
+        전환)과 완전히 분리된 전용 화면. LESSONS 레지스트리에도 올리지
+        않고, 데이터도 l09_topdown_submissions 전용 테이블만 사용해
+        연구 분석 대상 event_logs/quiz_results와 섞이지 않는다.
+      */}
+      <Route
+        path="/l09"
+        element={
+          <RequireAuth>
+            <TopdownPage />
+          </RequireAuth>
+        }
+      />
+      <Route
+        path="/l09/teacher"
+        element={
+          <RequireAuth>
+            <RequireAdmin>
+              <TopdownTeacherPage />
+            </RequireAdmin>
+          </RequireAuth>
+        }
+      />
       <Route
         element={
           <RequireAuth>

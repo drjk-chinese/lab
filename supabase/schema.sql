@@ -126,6 +126,31 @@ create policy "quiz_results: students insert own" on quiz_results
 create policy "quiz_results: admins read all" on quiz_results
   for select using (public.is_admin(auth.uid()));
 
+-- ── l09_topdown_submissions ─────────────────────────────────────────────
+-- 9과 "纸火车笔"的笑话 탑다운 읽기 활동 전용 테이블. event_logs/quiz_results
+-- (연구 분석 대상)와 완전히 분리되어 있으며, student_activity_summary 뷰를
+-- 비롯한 기존 관리자 활동현황 통계에는 전혀 반영되지 않는다.
+-- kind: 'comprehension_initial' | 'comprehension_final' | 'question_corner'
+--       | 'vocab_guess' | 'mission_answer'
+create table if not exists l09_topdown_submissions (
+  id bigint generated always as identity primary key,
+  student_id text not null,
+  kind text not null,
+  block_id text,
+  payload jsonb not null,
+  created_at timestamptz not null default now()
+);
+
+alter table l09_topdown_submissions enable row level security;
+
+create policy "l09: students insert own" on l09_topdown_submissions
+  for insert with check (
+    student_id = (select p.student_id from profiles p where p.id = auth.uid())
+  );
+
+create policy "l09: admins read all" on l09_topdown_submissions
+  for select using (public.is_admin(auth.uid()));
+
 -- ── activity dashboard helper view ─────────────────────────────────────
 -- Backs the admin "활동현황" table: per-student login count, checked-word
 -- count, quiz accuracy, sentence play count, recording count, first/last
