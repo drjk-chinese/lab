@@ -1,0 +1,383 @@
+{
+  "lesson_id": "L09",
+  "grammar_cards": [
+    {
+      "card_id": "G1",
+      "title": "在 (개사·동사·부사)",
+      "structure": "개사: 在 + 장소/시간 + 동사 ; 동사: 주어 + 在 + 장소 ; 부사: 주어 + 在 + 동사",
+      "meaning": "개사로는 '~에서'(장소·시간·범위), 동사로는 '존재하다, ~에 있다', 부사로는 '지금 ~하고 있다'(동사 수식)를 나타낸다. 동사 在는 了를 붙일 수 있지만 보어를 가질 수 없고 중첩할 수 없다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "我开始学汉语是在北京语言学院。",
+          "pinyin": "Wǒ kāishǐ xué Hànyǔ shì zài Běijīng Yǔyán Xuéyuàn.",
+          "meaning_kr": "내가 중국어를 배우기 시작한 곳은 베이징어언학원이다.",
+          "usage": "개사"
+        },
+        {
+          "source": "extra",
+          "hanzi": "在一九九二年韩中建交。",
+          "pinyin": "Zài yī jiǔ jiǔ èr nián Hán-Zhōng jiànjiāo.",
+          "meaning_kr": "1992년에 한중 수교를 했다.",
+          "usage": "개사(시간)"
+        },
+        {
+          "source": "extra",
+          "hanzi": "奶奶早已不在了。",
+          "pinyin": "Nǎinai zǎoyǐ bú zài le.",
+          "meaning_kr": "할머니께서는 일찍이 돌아가셨다.",
+          "usage": "동사"
+        },
+        {
+          "source": "extra",
+          "hanzi": "金校长在会议室吗？",
+          "pinyin": "Jīn xiàozhǎng zài huìyìshì ma?",
+          "meaning_kr": "김 교장선생님은 회의실에 계세요?",
+          "usage": "동사"
+        },
+        {
+          "source": "extra",
+          "hanzi": "他在看书。",
+          "pinyin": "Tā zài kàn shū.",
+          "meaning_kr": "그는 지금 책을 보고 있다.",
+          "usage": "부사"
+        }
+      ]
+    },
+    {
+      "card_id": "G2",
+      "title": "比起…来",
+      "structure": "比起 + A + 来，B …",
+      "meaning": "'A와 비교하면'이라는 뜻으로, 비교의 기준을 앞에 제시한다. 'A跟B比起来' 형태로도 쓰인다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "比起别的同学来，我的汉语还不错。",
+          "pinyin": "Bǐqǐ bié de tóngxué lái, wǒ de Hànyǔ hái búcuò.",
+          "meaning_kr": "다른 친구들과 비교하면 내 중국어는 꽤 괜찮은 편이다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "比起北京来，上海更热。",
+          "pinyin": "Bǐqǐ Běijīng lái, Shànghǎi gèng rè.",
+          "meaning_kr": "베이징과 비교하면 상하이가 더 덥다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "跟去年比起来，今年的学生多了。",
+          "pinyin": "Gēn qùnián bǐ qǐlái, jīnnián de xuésheng duō le.",
+          "meaning_kr": "작년과 비교하면 올해 학생이 많아졌다.",
+          "usage": "A跟B比起来"
+        }
+      ]
+    },
+    {
+      "card_id": "G3",
+      "title": "常常",
+      "structure": "주어 + 常常 + 동사",
+      "meaning": "부사로 '늘, 자주, 항상, 종종'의 뜻이며, 어떤 상황이 자주 출현함을 나타낸다. 부정형은 보통 '不常'으로 쓰며 '不常常'으로는 쓰지 않는다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "上课的时候老师常常表扬我。",
+          "pinyin": "Shàngkè de shíhou lǎoshī chángcháng biǎoyáng wǒ.",
+          "meaning_kr": "수업 시간에 선생님은 자주 나를 칭찬하셨다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "晚饭后我常常去散步。",
+          "pinyin": "Wǎnfàn hòu wǒ chángcháng qù sànbù.",
+          "meaning_kr": "저녁을 먹은 후 나는 종종 산책을 한다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "他上学常常迟到。",
+          "pinyin": "Tā shàngxué chángcháng chídào.",
+          "meaning_kr": "그는 늘 학교에 지각한다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "我不常去电影院。",
+          "pinyin": "Wǒ bù cháng qù diànyǐngyuàn.",
+          "meaning_kr": "나는 영화관에 자주 가지 않는다.",
+          "usage": "부정형 不常"
+        }
+      ]
+    },
+    {
+      "card_id": "G4",
+      "title": "一…就…",
+      "structure": "주어 + 一 + 동작A + 就 + 동작B",
+      "meaning": "'~하자마자 바로 ~하다'라는 뜻으로, 앞의 동작이 일어난 뒤 곧바로 뒤의 동작이 이어짐을 나타낸다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "我一走进商店就对售货员说：“你们好！”",
+          "pinyin": "Wǒ yì zǒujìn shāngdiàn jiù duì shòuhuòyuán shuō: “Nǐmen hǎo!”",
+          "meaning_kr": "나는 상점에 들어서자마자 판매원에게 “안녕하세요!”라고 말했다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "他一到家就睡觉了。",
+          "pinyin": "Tā yí dào jiā jiù shuìjiào le.",
+          "meaning_kr": "그는 집에 도착하자마자 잠들었다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "我一看就明白了。",
+          "pinyin": "Wǒ yí kàn jiù míngbai le.",
+          "meaning_kr": "나는 보자마자 바로 이해했다."
+        }
+      ]
+    },
+    {
+      "card_id": "G5",
+      "title": "虽然…但是…",
+      "structure": "虽然 + A，但是 + B",
+      "meaning": "'비록 ~하지만 ~하다'라는 뜻의 고정형식. 但是는 전환관계를 나타내며 뒷문장 맨앞에 쓰여 앞문장과 대립·제한·보충의 내용을 나타낸다. 但是 뒤에 也·却 등이 호응하기도 하고, 앞문장에는 虽然·尽管이 자주 쓰인다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "虽然这样说，但是我的心里还是特别高兴。",
+          "pinyin": "Suīrán zhèyàng shuō, dànshì wǒ de xīnli háishi tèbié gāoxìng.",
+          "meaning_kr": "비록 이렇게 말했지만, 내 마음은 그래도 무척 기뻤다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "我虽然对汉语很有兴趣，但是连一句话也不会说。",
+          "pinyin": "Wǒ suīrán duì Hànyǔ hěn yǒu xìngqù, dànshì lián yí jù huà yě bú huì shuō.",
+          "meaning_kr": "나는 비록 중국어에 관심이 매우 많지만, 한마디도 못한다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "虽然下雨了，但是他还是来了。",
+          "pinyin": "Suīrán xià yǔ le, dànshì tā háishi lái le.",
+          "meaning_kr": "비록 비가 왔지만 그는 그래도 왔다."
+        }
+      ]
+    },
+    {
+      "card_id": "G6",
+      "title": "过来 (방향보어)",
+      "structure": "동사 + 过来 ; 동사 + 得/不 + 过来",
+      "meaning": "'오다'라는 뜻으로 다른 지점에서 말하는 사람(서술 대상) 쪽으로 오는 것을 나타낸다. 동사 뒤 보어로 쓰여 시간·능력·수량이 충분함을 나타내기도 하며, 동사와 过来 사이에 得나 不를 넣어 가능/불가능을 표현한다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "听到她的话，周围的人也走了过来。",
+          "pinyin": "Tīngdào tā de huà, zhōuwéi de rén yě zǒu le guòlái.",
+          "meaning_kr": "그녀의 말을 듣고 주위 사람들도 다가왔다.",
+          "usage": "방향"
+        },
+        {
+          "source": "extra",
+          "hanzi": "汽车过来了，注意！",
+          "pinyin": "Qìchē guòlái le, zhùyì!",
+          "meaning_kr": "자동차가 오니까 주의하세요!",
+          "usage": "방향"
+        },
+        {
+          "source": "extra",
+          "hanzi": "你借这么多书，看得过来吗？",
+          "pinyin": "Nǐ jiè zhème duō shū, kàn de guòlái ma?",
+          "meaning_kr": "책을 이렇게 많이 빌렸는데 다 볼 수 있어요?",
+          "usage": "충분함(가능보어)"
+        }
+      ]
+    },
+    {
+      "card_id": "G7",
+      "title": "정반의문문 (是不是 / 会不会)",
+      "structure": "주어 + 是不是 + 서술어？ ; 주어 + 会不会 + 동사？",
+      "meaning": "긍정형과 부정형을 나란히 써서 묻는 의문문이다. 이미 정반의문문이므로 문장 끝에 吗를 쓰지 않으며, 대신 呀·呢 같은 어기조사를 붙일 수 있다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "你是不是想到火车站去呀？",
+          "pinyin": "Nǐ shì bu shì xiǎng dào huǒchēzhàn qù ya?",
+          "meaning_kr": "기차역에 가고 싶은 거예요?"
+        },
+        {
+          "source": "text",
+          "hanzi": "你会不会说英语呀？",
+          "pinyin": "Nǐ huì bu huì shuō Yīngyǔ ya?",
+          "meaning_kr": "영어 할 줄 아세요?"
+        },
+        {
+          "source": "extra",
+          "hanzi": "你明天来不来？",
+          "pinyin": "Nǐ míngtiān lái bu lái?",
+          "meaning_kr": "너 내일 올 거야 안 올 거야?"
+        }
+      ]
+    },
+    {
+      "card_id": "G8",
+      "title": "동사 + 着 (A着B)",
+      "structure": "주어 + 동사A + 着 + 동사B",
+      "meaning": "着는 동작의 지속을 나타낸다. 'A着B' 형식으로 쓰이면 'A하면서 B하다', 즉 A가 B의 방식·상태를 나타낸다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "他笑着给我解释。",
+          "pinyin": "Tā xiàozhe gěi wǒ jiěshì.",
+          "meaning_kr": "그는 웃으며 나에게 설명해 주었다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "她听着音乐做作业。",
+          "pinyin": "Tā tīngzhe yīnyuè zuò zuòyè.",
+          "meaning_kr": "그녀는 음악을 들으며 숙제를 한다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "我们走着去吧。",
+          "pinyin": "Wǒmen zǒuzhe qù ba.",
+          "meaning_kr": "우리 걸어서 가자."
+        }
+      ]
+    },
+    {
+      "card_id": "G9",
+      "title": "把A说成B",
+      "structure": "주어 + 把 + A + 说成(了) + B",
+      "meaning": "'A를 B라고 (잘못) 말하다'라는 뜻. 成은 결과보어로 'A가 B로 바뀌다/되다'를 나타내며, 看成(~로 잘못 보다)·写成(~로 잘못 쓰다)처럼도 쓰인다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "原来我把“或者”说成了“火车”。",
+          "pinyin": "Yuánlái wǒ bǎ “huòzhě” shuōchéng le “huǒchē”.",
+          "meaning_kr": "알고 보니 내가 ‘或者’를 ‘火车’라고 말했던 것이다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "他把“四”说成了“十”。",
+          "pinyin": "Tā bǎ “sì” shuōchéng le “shí”.",
+          "meaning_kr": "그는 ‘四’를 ‘十’라고 말했다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "我把“己”写成了“已”。",
+          "pinyin": "Wǒ bǎ “jǐ” xiěchéng le “yǐ”.",
+          "meaning_kr": "나는 ‘己’를 ‘已’로 잘못 썼다.",
+          "usage": "写成"
+        }
+      ]
+    },
+    {
+      "card_id": "G10",
+      "title": "或者 vs 和",
+      "structure": "A + 或者 + B (선택) ; A + 和 + B (병렬)",
+      "meaning": "或者는 접속사로 '또는, 혹은'이라는 선택을 나타내고(无论·不论·不管과 호응), 부사로는 '아마, 혹시'라는 추측을 나타낸다. 둘 다 필요할 때(병렬)는 和를 써야 한다. 본문의 '纸或者笔'는 '종이와 펜'을 모두 사려는 것이므로 和가 맞다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "还有，“或者”这个词用得也不对，应该用“和”。",
+          "pinyin": "Háiyǒu, “huòzhě” zhè ge cí yòng de yě bú duì, yīnggāi yòng “hé”.",
+          "meaning_kr": "게다가 ‘或者’라는 단어도 잘못 썼는데, ‘和’를 써야 했다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "毕业以后当翻译，或者教书，我都乐意。",
+          "pinyin": "Bìyè yǐhòu dāng fānyì, huòzhě jiāo shū, wǒ dōu lèyì.",
+          "meaning_kr": "졸업 후 통역사가 되든 교사가 되든 나는 모두 만족한다.",
+          "usage": "접속사(선택)"
+        },
+        {
+          "source": "extra",
+          "hanzi": "你打个电话问问吧，或者还能买到卧铺票。",
+          "pinyin": "Nǐ dǎ ge diànhuà wènwen ba, huòzhě hái néng mǎidào wòpùpiào.",
+          "meaning_kr": "전화해서 물어봐, 혹시 침대표를 살 수 있을지도 몰라.",
+          "usage": "부사(추측)"
+        },
+        {
+          "source": "extra",
+          "hanzi": "我买纸和笔。",
+          "pinyin": "Wǒ mǎi zhǐ hé bǐ.",
+          "meaning_kr": "나는 종이와 펜을 산다.",
+          "usage": "和(병렬)"
+        }
+      ]
+    },
+    {
+      "card_id": "G11",
+      "title": "又是…又是…",
+      "structure": "又是 + A，又是 + B",
+      "meaning": "'~이고 또 ~이다'라는 뜻으로, 여러 가지 상황이 중복되거나 겹쳐 일어남을 나타낸다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "又是发音的错误，又是语法的错误。",
+          "pinyin": "Yòu shì fāyīn de cuòwù, yòu shì yǔfǎ de cuòwù.",
+          "meaning_kr": "발음도 틀리고, 어법도 틀렸다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "他又是唱歌，又是跳舞，忙了一个晚上。",
+          "pinyin": "Tā yòu shì chàng gē, yòu shì tiàowǔ, máng le yí ge wǎnshang.",
+          "meaning_kr": "그는 노래도 부르고 춤도 추며 저녁 내내 바빴다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "又是下雨，又是刮风，我们别出去了。",
+          "pinyin": "Yòu shì xià yǔ, yòu shì guā fēng, wǒmen bié chūqù le.",
+          "meaning_kr": "비도 오고 바람도 부니 우리 나가지 말자."
+        }
+      ]
+    },
+    {
+      "card_id": "G12",
+      "title": "可 + 동사 + 的 / 반어문 …呢？",
+      "structure": "有/没有 + 什么 + 可 + 동사 + 的 + (呢)？",
+      "meaning": "'可+동사+的'는 '~할 만한 것'이라는 뜻이다. '有什么可…的呢？'는 답을 요구하지 않는 반어문으로, '~할 만한 것이 전혀 없다'는 뜻을 강하게 나타낸다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "我还有什么可骄傲的呢？",
+          "pinyin": "Wǒ hái yǒu shénme kě jiāo'ào de ne?",
+          "meaning_kr": "내가 무슨 자랑할 만한 게 있겠는가? (= 자랑할 것이 전혀 없다)"
+        },
+        {
+          "source": "extra",
+          "hanzi": "这个电影没有什么可看的。",
+          "pinyin": "Zhè ge diànyǐng méiyǒu shénme kě kàn de.",
+          "meaning_kr": "이 영화는 볼 만한 게 없다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "这有什么可怕的呢？",
+          "pinyin": "Zhè yǒu shénme kě pà de ne?",
+          "meaning_kr": "이게 뭐가 무서울 게 있어? (= 전혀 무섭지 않다)"
+        }
+      ]
+    },
+    {
+      "card_id": "G13",
+      "title": "再也不",
+      "structure": "주어 + 再也不 + 동사 (+了)",
+      "meaning": "'이제 다시는, 더 이상은'이라는 뜻으로, 과거에 경험한 일을 앞으로 영원히 다시 하지 않겠다는 강한 부정을 나타낸다. 부정의 강도는 不再(부드러움) < 再不(단호함) < 再也不(가장 강경함, '영원히 ~아니다') 순이다.",
+      "examples": [
+        {
+          "source": "text",
+          "hanzi": "从那以后我更加努力地学习，再也不敢骄傲了。",
+          "pinyin": "Cóng nà yǐhòu wǒ gèngjiā nǔlì de xuéxí, zài yě bù gǎn jiāo'ào le.",
+          "meaning_kr": "그 후로 나는 더욱 열심히 공부했고, 다시는 감히 우쭐대지 않았다."
+        },
+        {
+          "source": "extra",
+          "hanzi": "这个饭店太贵，我以后不再来了。",
+          "pinyin": "Zhè ge fàndiàn tài guì, wǒ yǐhòu bú zài lái le.",
+          "meaning_kr": "이 호텔은 너무 비싸서, 나는 앞으로 다시 오지 않겠다.",
+          "usage": "不再"
+        },
+        {
+          "source": "extra",
+          "hanzi": "我再也不想去了。",
+          "pinyin": "Wǒ zài yě bù xiǎng qù le.",
+          "meaning_kr": "나는 이제 다시는 가고 싶지 않다.",
+          "usage": "再也不"
+        }
+      ]
+    }
+  ]
+}

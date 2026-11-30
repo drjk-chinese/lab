@@ -1,0 +1,893 @@
+{
+  "lesson_id": "L09",
+  "sections": [
+    {
+      "section_id": "L09-S1",
+      "words": [
+        {
+          "word_id": "L09_001",
+          "hanzi": "开始",
+          "pinyin": "kāishǐ",
+          "meaning_kr": "시작하다",
+          "example": {
+            "text": "我们九点开始上课。",
+            "pinyin": "Wǒmen jiǔ diǎn kāishǐ shàngkè.",
+            "meaning_kr": "우리는 9시에 수업을 시작한다."
+          }
+        },
+        {
+          "word_id": "L09_002",
+          "hanzi": "汉语",
+          "pinyin": "Hànyǔ",
+          "meaning_kr": "중국어",
+          "example": {
+            "text": "我在大学学汉语。",
+            "pinyin": "Wǒ zài dàxué xué Hànyǔ.",
+            "meaning_kr": "나는 대학에서 중국어를 배운다."
+          }
+        },
+        {
+          "word_id": "L09_003",
+          "hanzi": "语言",
+          "pinyin": "yǔyán",
+          "meaning_kr": "언어",
+          "example": {
+            "text": "他会说三种语言。",
+            "pinyin": "Tā huì shuō sān zhǒng yǔyán.",
+            "meaning_kr": "그는 세 가지 언어를 할 줄 안다."
+          }
+        },
+        {
+          "word_id": "L09_004",
+          "hanzi": "学院",
+          "pinyin": "xuéyuàn",
+          "meaning_kr": "단과대학, 학원",
+          "example": {
+            "text": "她在外语学院工作。",
+            "pinyin": "Tā zài wàiyǔ xuéyuàn gōngzuò.",
+            "meaning_kr": "그녀는 외국어대학에서 일한다."
+          }
+        },
+        {
+          "word_id": "L09_005",
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "meaning_kr": "~라고 부르다",
+          "example": {
+            "text": "这个地方叫什么？",
+            "pinyin": "Zhè ge dìfang jiào shénme?",
+            "meaning_kr": "이곳은 뭐라고 부르나요?"
+          }
+        },
+        {
+          "word_id": "L09_006",
+          "hanzi": "班",
+          "pinyin": "bān",
+          "meaning_kr": "반, 학급",
+          "example": {
+            "text": "我们班有二十个学生。",
+            "pinyin": "Wǒmen bān yǒu èrshí ge xuésheng.",
+            "meaning_kr": "우리 반에는 학생이 20명 있다."
+          }
+        },
+        {
+          "word_id": "L09_007",
+          "hanzi": "留学生",
+          "pinyin": "liúxuéshēng",
+          "meaning_kr": "유학생",
+          "example": {
+            "text": "他是从韩国来的留学生。",
+            "pinyin": "Tā shì cóng Hánguó lái de liúxuéshēng.",
+            "meaning_kr": "그는 한국에서 온 유학생이다."
+          }
+        },
+        {
+          "word_id": "L09_008",
+          "hanzi": "来自",
+          "pinyin": "láizì",
+          "meaning_kr": "~에서 오다, ~로부터 오다",
+          "example": {
+            "text": "这些学生来自不同的城市。",
+            "pinyin": "Zhèxiē xuésheng láizì bùtóng de chéngshì.",
+            "meaning_kr": "이 학생들은 서로 다른 도시에서 왔다."
+          }
+        },
+        {
+          "word_id": "L09_009",
+          "hanzi": "不同",
+          "pinyin": "bùtóng",
+          "meaning_kr": "다르다, 같지 않다",
+          "example": {
+            "text": "每个人的想法都不同。",
+            "pinyin": "Měi ge rén de xiǎngfǎ dōu bùtóng.",
+            "meaning_kr": "사람마다 생각이 다 다르다."
+          }
+        },
+        {
+          "word_id": "L09_010",
+          "hanzi": "国家",
+          "pinyin": "guójiā",
+          "meaning_kr": "국가, 나라",
+          "example": {
+            "text": "你去过几个国家？",
+            "pinyin": "Nǐ qùguo jǐ ge guójiā?",
+            "meaning_kr": "너는 몇 개 나라에 가 봤니?"
+          }
+        },
+        {
+          "word_id": "L09_011",
+          "hanzi": "比起",
+          "pinyin": "bǐqǐ",
+          "meaning_kr": "~와 비교하면",
+          "example": {
+            "text": "比起去年来，今年冷多了。",
+            "pinyin": "Bǐqǐ qùnián lái, jīnnián lěng duō le.",
+            "meaning_kr": "작년과 비교하면 올해가 훨씬 춥다."
+          }
+        },
+        {
+          "word_id": "L09_012",
+          "hanzi": "同学",
+          "pinyin": "tóngxué",
+          "meaning_kr": "학우, 반 친구",
+          "example": {
+            "text": "他是我的大学同学。",
+            "pinyin": "Tā shì wǒ de dàxué tóngxué.",
+            "meaning_kr": "그는 내 대학 동기이다."
+          }
+        },
+        {
+          "word_id": "L09_013",
+          "hanzi": "不错",
+          "pinyin": "búcuò",
+          "meaning_kr": "괜찮다, 좋다",
+          "example": {
+            "text": "这家饭馆的菜很不错。",
+            "pinyin": "Zhè jiā fànguǎn de cài hěn búcuò.",
+            "meaning_kr": "이 식당의 음식은 꽤 괜찮다."
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "L09-S2",
+      "words": [
+        {
+          "word_id": "L09_014",
+          "hanzi": "上课",
+          "pinyin": "shàngkè",
+          "meaning_kr": "수업하다, 수업을 듣다",
+          "example": {
+            "text": "明天上午我们不上课。",
+            "pinyin": "Míngtiān shàngwǔ wǒmen bú shàngkè.",
+            "meaning_kr": "내일 오전에 우리는 수업이 없다."
+          }
+        },
+        {
+          "word_id": "L09_015",
+          "hanzi": "常常",
+          "pinyin": "chángcháng",
+          "meaning_kr": "늘, 자주, 종종",
+          "example": {
+            "text": "晚饭后我常常去散步。",
+            "pinyin": "Wǎnfàn hòu wǒ chángcháng qù sànbù.",
+            "meaning_kr": "저녁을 먹은 후 나는 종종 산책을 한다."
+          }
+        },
+        {
+          "word_id": "L09_016",
+          "hanzi": "表扬",
+          "pinyin": "biǎoyáng",
+          "meaning_kr": "칭찬하다; 칭찬",
+          "example": {
+            "text": "老师表扬了他的作业。",
+            "pinyin": "Lǎoshī biǎoyáng le tā de zuòyè.",
+            "meaning_kr": "선생님은 그의 숙제를 칭찬하셨다."
+          }
+        },
+        {
+          "word_id": "L09_017",
+          "hanzi": "下课",
+          "pinyin": "xiàkè",
+          "meaning_kr": "수업을 마치다",
+          "example": {
+            "text": "下课以后我们去吃饭吧。",
+            "pinyin": "Xiàkè yǐhòu wǒmen qù chīfàn ba.",
+            "meaning_kr": "수업 끝나고 밥 먹으러 가자."
+          }
+        },
+        {
+          "word_id": "L09_018",
+          "hanzi": "应该",
+          "pinyin": "yīnggāi",
+          "meaning_kr": "마땅히 ~해야 한다",
+          "example": {
+            "text": "你应该早点儿休息。",
+            "pinyin": "Nǐ yīnggāi zǎodiǎnr xiūxi.",
+            "meaning_kr": "너는 좀 일찍 쉬어야 한다."
+          }
+        },
+        {
+          "word_id": "L09_019",
+          "hanzi": "跟",
+          "pinyin": "gēn",
+          "meaning_kr": "~와, ~과 (개사)",
+          "example": {
+            "text": "我想跟你一起去。",
+            "pinyin": "Wǒ xiǎng gēn nǐ yìqǐ qù.",
+            "meaning_kr": "나는 너와 함께 가고 싶다."
+          }
+        },
+        {
+          "word_id": "L09_020",
+          "hanzi": "说话",
+          "pinyin": "shuōhuà",
+          "meaning_kr": "말하다, 이야기하다",
+          "example": {
+            "text": "上课的时候不要说话。",
+            "pinyin": "Shàngkè de shíhou búyào shuōhuà.",
+            "meaning_kr": "수업 시간에는 떠들지 마라."
+          }
+        },
+        {
+          "word_id": "L09_021",
+          "hanzi": "每次",
+          "pinyin": "měi cì",
+          "meaning_kr": "매번, ~할 때마다",
+          "example": {
+            "text": "每次见到他，他都很忙。",
+            "pinyin": "Měi cì jiàndào tā, tā dōu hěn máng.",
+            "meaning_kr": "그를 볼 때마다 그는 늘 바쁘다."
+          }
+        },
+        {
+          "word_id": "L09_022",
+          "hanzi": "心里",
+          "pinyin": "xīnli",
+          "meaning_kr": "마음속",
+          "example": {
+            "text": "我心里有点儿紧张。",
+            "pinyin": "Wǒ xīnli yǒudiǎnr jǐnzhāng.",
+            "meaning_kr": "나는 마음속으로 조금 긴장된다."
+          }
+        },
+        {
+          "word_id": "L09_023",
+          "hanzi": "有点儿",
+          "pinyin": "yǒudiǎnr",
+          "meaning_kr": "조금, 약간 (주로 부정적 어감)",
+          "example": {
+            "text": "今天有点儿冷。",
+            "pinyin": "Jīntiān yǒudiǎnr lěng.",
+            "meaning_kr": "오늘은 조금 춥다."
+          }
+        },
+        {
+          "word_id": "L09_024",
+          "hanzi": "骄傲",
+          "pinyin": "jiāo'ào",
+          "meaning_kr": "자만하다, 거만하다; 자랑스럽다",
+          "example": {
+            "text": "取得了好成绩也不要骄傲。",
+            "pinyin": "Qǔdé le hǎo chéngjì yě búyào jiāo'ào.",
+            "meaning_kr": "좋은 성적을 얻어도 자만하지 마라."
+          }
+        },
+        {
+          "word_id": "L09_025",
+          "hanzi": "觉得",
+          "pinyin": "juéde",
+          "meaning_kr": "~라고 생각하다, 느끼다",
+          "example": {
+            "text": "我觉得这本书很有意思。",
+            "pinyin": "Wǒ juéde zhè běn shū hěn yǒu yìsi.",
+            "meaning_kr": "나는 이 책이 재미있다고 생각한다."
+          }
+        },
+        {
+          "word_id": "L09_026",
+          "hanzi": "自己",
+          "pinyin": "zìjǐ",
+          "meaning_kr": "자기, 자신",
+          "example": {
+            "text": "这件事你自己决定吧。",
+            "pinyin": "Zhè jiàn shì nǐ zìjǐ juédìng ba.",
+            "meaning_kr": "이 일은 네 스스로 결정해."
+          }
+        },
+        {
+          "word_id": "L09_027",
+          "hanzi": "试",
+          "pinyin": "shì",
+          "meaning_kr": "시험해 보다, 시도하다",
+          "example": {
+            "text": "这件衣服你试试吧。",
+            "pinyin": "Zhè jiàn yīfu nǐ shìshi ba.",
+            "meaning_kr": "이 옷 한번 입어 봐."
+          }
+        },
+        {
+          "word_id": "L09_028",
+          "hanzi": "水平",
+          "pinyin": "shuǐpíng",
+          "meaning_kr": "수준, 실력",
+          "example": {
+            "text": "他的汉语水平很高。",
+            "pinyin": "Tā de Hànyǔ shuǐpíng hěn gāo.",
+            "meaning_kr": "그의 중국어 실력은 매우 높다."
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "L09-S3",
+      "words": [
+        {
+          "word_id": "L09_029",
+          "hanzi": "商店",
+          "pinyin": "shāngdiàn",
+          "meaning_kr": "상점, 가게",
+          "example": {
+            "text": "我去商店买点儿水果。",
+            "pinyin": "Wǒ qù shāngdiàn mǎi diǎnr shuǐguǒ.",
+            "meaning_kr": "나는 가게에 가서 과일을 좀 산다."
+          }
+        },
+        {
+          "word_id": "L09_030",
+          "hanzi": "东西",
+          "pinyin": "dōngxi",
+          "meaning_kr": "물건",
+          "example": {
+            "text": "周末我想去买东西。",
+            "pinyin": "Zhōumò wǒ xiǎng qù mǎi dōngxi.",
+            "meaning_kr": "주말에 나는 물건을 사러 가고 싶다."
+          }
+        },
+        {
+          "word_id": "L09_031",
+          "hanzi": "走进",
+          "pinyin": "zǒujìn",
+          "meaning_kr": "걸어 들어가다",
+          "example": {
+            "text": "他走进了教室。",
+            "pinyin": "Tā zǒujìn le jiàoshì.",
+            "meaning_kr": "그는 교실로 걸어 들어갔다."
+          }
+        },
+        {
+          "word_id": "L09_032",
+          "hanzi": "售货员",
+          "pinyin": "shòuhuòyuán",
+          "meaning_kr": "판매원, 점원",
+          "example": {
+            "text": "售货员很热情地帮助我。",
+            "pinyin": "Shòuhuòyuán hěn rèqíng de bāngzhù wǒ.",
+            "meaning_kr": "판매원이 매우 친절하게 나를 도와주었다."
+          }
+        },
+        {
+          "word_id": "L09_033",
+          "hanzi": "位",
+          "pinyin": "wèi",
+          "meaning_kr": "분 (사람을 높여 세는 양사)",
+          "example": {
+            "text": "这位老师姓王。",
+            "pinyin": "Zhè wèi lǎoshī xìng Wáng.",
+            "meaning_kr": "이 선생님은 성이 왕씨이다."
+          }
+        },
+        {
+          "word_id": "L09_034",
+          "hanzi": "惊讶",
+          "pinyin": "jīngyà",
+          "meaning_kr": "놀라다, 의아해하다",
+          "example": {
+            "text": "听到这个消息，大家都很惊讶。",
+            "pinyin": "Tīngdào zhè ge xiāoxi, dàjiā dōu hěn jīngyà.",
+            "meaning_kr": "이 소식을 듣고 모두 매우 놀랐다."
+          }
+        },
+        {
+          "word_id": "L09_035",
+          "hanzi": "句",
+          "pinyin": "jù",
+          "meaning_kr": "마디, 문장 (양사)",
+          "example": {
+            "text": "他只说了一句话。",
+            "pinyin": "Tā zhǐ shuō le yí jù huà.",
+            "meaning_kr": "그는 한마디만 했다."
+          }
+        },
+        {
+          "word_id": "L09_036",
+          "hanzi": "哟",
+          "pinyin": "yō",
+          "meaning_kr": "어머, 어 (가벼운 놀라움을 나타내는 감탄사)",
+          "example": {
+            "text": "哟，你怎么来了？",
+            "pinyin": "Yō, nǐ zěnme lái le?",
+            "meaning_kr": "어머, 네가 어떻게 왔니?"
+          }
+        },
+        {
+          "word_id": "L09_037",
+          "hanzi": "马马虎虎",
+          "pinyin": "mǎmahūhū",
+          "meaning_kr": "그저 그렇다; 대충대충이다",
+          "example": {
+            "text": "我的英语马马虎虎。",
+            "pinyin": "Wǒ de Yīngyǔ mǎmahūhū.",
+            "meaning_kr": "내 영어는 그저 그렇다."
+          }
+        },
+        {
+          "word_id": "L09_038",
+          "hanzi": "虽然",
+          "pinyin": "suīrán",
+          "meaning_kr": "비록 ~하지만",
+          "example": {
+            "text": "虽然很累，但是我很开心。",
+            "pinyin": "Suīrán hěn lèi, dànshì wǒ hěn kāixīn.",
+            "meaning_kr": "비록 피곤하지만 나는 즐겁다."
+          }
+        },
+        {
+          "word_id": "L09_039",
+          "hanzi": "但是",
+          "pinyin": "dànshì",
+          "meaning_kr": "그러나, 하지만",
+          "example": {
+            "text": "这件衣服很好看，但是太贵了。",
+            "pinyin": "Zhè jiàn yīfu hěn hǎokàn, dànshì tài guì le.",
+            "meaning_kr": "이 옷은 예쁘지만 너무 비싸다."
+          }
+        },
+        {
+          "word_id": "L09_040",
+          "hanzi": "还是",
+          "pinyin": "háishi",
+          "meaning_kr": "여전히, 그래도",
+          "example": {
+            "text": "下了雨，他还是来了。",
+            "pinyin": "Xià le yǔ, tā háishi lái le.",
+            "meaning_kr": "비가 왔지만 그는 그래도 왔다."
+          }
+        },
+        {
+          "word_id": "L09_041",
+          "hanzi": "特别",
+          "pinyin": "tèbié",
+          "meaning_kr": "특히, 아주",
+          "example": {
+            "text": "今天特别热。",
+            "pinyin": "Jīntiān tèbié rè.",
+            "meaning_kr": "오늘은 특히 덥다."
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "L09-S4",
+      "words": [
+        {
+          "word_id": "L09_042",
+          "hanzi": "另",
+          "pinyin": "lìng",
+          "meaning_kr": "다른, 그 밖의",
+          "example": {
+            "text": "我还有另一个问题。",
+            "pinyin": "Wǒ hái yǒu lìng yí ge wèntí.",
+            "meaning_kr": "나는 다른 질문이 하나 더 있다."
+          }
+        },
+        {
+          "word_id": "L09_043",
+          "hanzi": "回答",
+          "pinyin": "huídá",
+          "meaning_kr": "대답하다",
+          "example": {
+            "text": "请回答我的问题。",
+            "pinyin": "Qǐng huídá wǒ de wèntí.",
+            "meaning_kr": "제 질문에 대답해 주세요."
+          }
+        },
+        {
+          "word_id": "L09_044",
+          "hanzi": "纸",
+          "pinyin": "zhǐ",
+          "meaning_kr": "종이",
+          "example": {
+            "text": "请给我一张纸。",
+            "pinyin": "Qǐng gěi wǒ yì zhāng zhǐ.",
+            "meaning_kr": "종이 한 장 주세요."
+          }
+        },
+        {
+          "word_id": "L09_045",
+          "hanzi": "火车",
+          "pinyin": "huǒchē",
+          "meaning_kr": "기차",
+          "example": {
+            "text": "我们坐火车去上海。",
+            "pinyin": "Wǒmen zuò huǒchē qù Shànghǎi.",
+            "meaning_kr": "우리는 기차를 타고 상하이에 간다."
+          }
+        },
+        {
+          "word_id": "L09_046",
+          "hanzi": "笔",
+          "pinyin": "bǐ",
+          "meaning_kr": "펜, 필기구",
+          "example": {
+            "text": "这支笔是谁的？",
+            "pinyin": "Zhè zhī bǐ shì shéi de?",
+            "meaning_kr": "이 펜은 누구 거야?"
+          }
+        },
+        {
+          "word_id": "L09_047",
+          "hanzi": "火车站",
+          "pinyin": "huǒchēzhàn",
+          "meaning_kr": "기차역",
+          "example": {
+            "text": "火车站离这儿远吗？",
+            "pinyin": "Huǒchēzhàn lí zhèr yuǎn ma?",
+            "meaning_kr": "기차역은 여기서 멀어요?"
+          }
+        },
+        {
+          "word_id": "L09_048",
+          "hanzi": "周围",
+          "pinyin": "zhōuwéi",
+          "meaning_kr": "주위, 주변",
+          "example": {
+            "text": "学校周围有很多饭馆。",
+            "pinyin": "Xuéxiào zhōuwéi yǒu hěn duō fànguǎn.",
+            "meaning_kr": "학교 주변에는 식당이 많다."
+          }
+        },
+        {
+          "word_id": "L09_049",
+          "hanzi": "过来",
+          "pinyin": "guòlái",
+          "meaning_kr": "(이쪽으로) 오다, 다가오다",
+          "example": {
+            "text": "你过来一下。",
+            "pinyin": "Nǐ guòlái yíxià.",
+            "meaning_kr": "너 이리 좀 와 봐."
+          }
+        },
+        {
+          "word_id": "L09_050",
+          "hanzi": "年轻人",
+          "pinyin": "niánqīngrén",
+          "meaning_kr": "젊은이",
+          "example": {
+            "text": "现在的年轻人都喜欢用手机。",
+            "pinyin": "Xiànzài de niánqīngrén dōu xǐhuan yòng shǒujī.",
+            "meaning_kr": "요즘 젊은이들은 모두 휴대폰 쓰는 것을 좋아한다."
+          }
+        },
+        {
+          "word_id": "L09_051",
+          "hanzi": "听懂",
+          "pinyin": "tīngdǒng",
+          "meaning_kr": "알아듣다",
+          "example": {
+            "text": "老师的话你听懂了吗？",
+            "pinyin": "Lǎoshī de huà nǐ tīngdǒng le ma?",
+            "meaning_kr": "선생님 말씀 알아들었어?"
+          }
+        },
+        {
+          "word_id": "L09_052",
+          "hanzi": "不敢",
+          "pinyin": "bù gǎn",
+          "meaning_kr": "감히 ~하지 못하다",
+          "example": {
+            "text": "我不敢一个人去。",
+            "pinyin": "Wǒ bù gǎn yí ge rén qù.",
+            "meaning_kr": "나는 혼자서 갈 엄두가 안 난다."
+          }
+        },
+        {
+          "word_id": "L09_053",
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "meaning_kr": "서둘러, 급히; 바쁘다",
+          "example": {
+            "text": "他忙站起来说“对不起”。",
+            "pinyin": "Tā máng zhàn qǐlái shuō “duìbuqǐ”.",
+            "meaning_kr": "그는 서둘러 일어나 “죄송합니다”라고 말했다."
+          }
+        },
+        {
+          "word_id": "L09_054",
+          "hanzi": "英语",
+          "pinyin": "Yīngyǔ",
+          "meaning_kr": "영어",
+          "example": {
+            "text": "她的英语说得很流利。",
+            "pinyin": "Tā de Yīngyǔ shuō de hěn liúlì.",
+            "meaning_kr": "그녀는 영어를 매우 유창하게 한다."
+          }
+        },
+        {
+          "word_id": "L09_055",
+          "hanzi": "点头",
+          "pinyin": "diǎn tóu",
+          "meaning_kr": "고개를 끄덕이다",
+          "example": {
+            "text": "他听了我的话，点了点头。",
+            "pinyin": "Tā tīng le wǒ de huà, diǎn le diǎn tóu.",
+            "meaning_kr": "그는 내 말을 듣고 고개를 끄덕였다."
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "L09-S5",
+      "words": [
+        {
+          "word_id": "L09_056",
+          "hanzi": "意思",
+          "pinyin": "yìsi",
+          "meaning_kr": "생각, 뜻, 의미",
+          "example": {
+            "text": "这个词是什么意思？",
+            "pinyin": "Zhè ge cí shì shénme yìsi?",
+            "meaning_kr": "이 단어는 무슨 뜻이에요?"
+          }
+        },
+        {
+          "word_id": "L09_057",
+          "hanzi": "笑",
+          "pinyin": "xiào",
+          "meaning_kr": "웃다",
+          "example": {
+            "text": "听了他的话，大家都笑了。",
+            "pinyin": "Tīng le tā de huà, dàjiā dōu xiào le.",
+            "meaning_kr": "그의 말을 듣고 모두 웃었다."
+          }
+        },
+        {
+          "word_id": "L09_058",
+          "hanzi": "解释",
+          "pinyin": "jiěshì",
+          "meaning_kr": "설명하다, 해석하다",
+          "example": {
+            "text": "请你给我解释一下。",
+            "pinyin": "Qǐng nǐ gěi wǒ jiěshì yíxià.",
+            "meaning_kr": "저에게 좀 설명해 주세요."
+          }
+        },
+        {
+          "word_id": "L09_059",
+          "hanzi": "原来",
+          "pinyin": "yuánlái",
+          "meaning_kr": "알고 보니; 원래",
+          "example": {
+            "text": "原来是你啊！",
+            "pinyin": "Yuánlái shì nǐ a!",
+            "meaning_kr": "알고 보니 너였구나!"
+          }
+        },
+        {
+          "word_id": "L09_060",
+          "hanzi": "或者",
+          "pinyin": "huòzhě",
+          "meaning_kr": "혹은, 또는 (선택)",
+          "example": {
+            "text": "你明天或者后天来都可以。",
+            "pinyin": "Nǐ míngtiān huòzhě hòutiān lái dōu kěyǐ.",
+            "meaning_kr": "내일이나 모레 와도 다 괜찮다."
+          }
+        },
+        {
+          "word_id": "L09_061",
+          "hanzi": "怪不得",
+          "pinyin": "guàibude",
+          "meaning_kr": "어쩐지, 과연",
+          "example": {
+            "text": "下雪了，怪不得这么冷。",
+            "pinyin": "Xià xuě le, guàibude zhème lěng.",
+            "meaning_kr": "눈이 왔구나, 어쩐지 이렇게 춥더라."
+          }
+        },
+        {
+          "word_id": "L09_062",
+          "hanzi": "词",
+          "pinyin": "cí",
+          "meaning_kr": "단어, 낱말",
+          "example": {
+            "text": "这个词我不认识。",
+            "pinyin": "Zhè ge cí wǒ bú rènshi.",
+            "meaning_kr": "이 단어는 나는 모른다."
+          }
+        },
+        {
+          "word_id": "L09_063",
+          "hanzi": "哎呀",
+          "pinyin": "āiyā",
+          "meaning_kr": "아이고, 아이참 (놀라움·원망·아쉬움)",
+          "example": {
+            "text": "哎呀，我忘带钥匙了！",
+            "pinyin": "Āiyā, wǒ wàng dài yàoshi le!",
+            "meaning_kr": "아이고, 열쇠 챙기는 걸 깜빡했네!"
+          }
+        },
+        {
+          "word_id": "L09_064",
+          "hanzi": "只有",
+          "pinyin": "zhǐyǒu",
+          "meaning_kr": "겨우, 단지 ~밖에 없다",
+          "example": {
+            "text": "教室里只有两个人。",
+            "pinyin": "Jiàoshì li zhǐyǒu liǎng ge rén.",
+            "meaning_kr": "교실에는 겨우 두 사람밖에 없다."
+          }
+        },
+        {
+          "word_id": "L09_065",
+          "hanzi": "字",
+          "pinyin": "zì",
+          "meaning_kr": "글자",
+          "example": {
+            "text": "这个字怎么念？",
+            "pinyin": "Zhè ge zì zěnme niàn?",
+            "meaning_kr": "이 글자는 어떻게 읽어요?"
+          }
+        },
+        {
+          "word_id": "L09_066",
+          "hanzi": "发音",
+          "pinyin": "fāyīn",
+          "meaning_kr": "발음; 발음하다",
+          "example": {
+            "text": "他的汉语发音很标准。",
+            "pinyin": "Tā de Hànyǔ fāyīn hěn biāozhǔn.",
+            "meaning_kr": "그의 중국어 발음은 매우 정확하다."
+          }
+        },
+        {
+          "word_id": "L09_067",
+          "hanzi": "错误",
+          "pinyin": "cuòwù",
+          "meaning_kr": "잘못, 실수, 오류",
+          "example": {
+            "text": "这个句子有一个错误。",
+            "pinyin": "Zhè ge jùzi yǒu yí ge cuòwù.",
+            "meaning_kr": "이 문장에는 오류가 하나 있다."
+          }
+        },
+        {
+          "word_id": "L09_068",
+          "hanzi": "语法",
+          "pinyin": "yǔfǎ",
+          "meaning_kr": "어법, 문법",
+          "example": {
+            "text": "汉语语法难不难？",
+            "pinyin": "Hànyǔ yǔfǎ nán bu nán?",
+            "meaning_kr": "중국어 문법은 어려워요?"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "L09-S6",
+      "words": [
+        {
+          "word_id": "L09_069",
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ",
+          "meaning_kr": "미안합니다, 죄송합니다",
+          "example": {
+            "text": "对不起，我来晚了。",
+            "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+            "meaning_kr": "죄송해요, 제가 늦었어요."
+          }
+        },
+        {
+          "word_id": "L09_070",
+          "hanzi": "向",
+          "pinyin": "xiàng",
+          "meaning_kr": "~에게, ~을 향하여",
+          "example": {
+            "text": "我们应该向他学习。",
+            "pinyin": "Wǒmen yīnggāi xiàng tā xuéxí.",
+            "meaning_kr": "우리는 그에게서 배워야 한다."
+          }
+        },
+        {
+          "word_id": "L09_071",
+          "hanzi": "然后",
+          "pinyin": "ránhòu",
+          "meaning_kr": "그런 후에, 그다음에",
+          "example": {
+            "text": "我们先吃饭，然后去看电影。",
+            "pinyin": "Wǒmen xiān chīfàn, ránhòu qù kàn diànyǐng.",
+            "meaning_kr": "우리 먼저 밥 먹고, 그다음에 영화 보러 가자."
+          }
+        },
+        {
+          "word_id": "L09_072",
+          "hanzi": "跑",
+          "pinyin": "pǎo",
+          "meaning_kr": "뛰다, 달리다",
+          "example": {
+            "text": "他每天早上跑步。",
+            "pinyin": "Tā měitiān zǎoshang pǎobù.",
+            "meaning_kr": "그는 매일 아침 달리기를 한다."
+          }
+        },
+        {
+          "word_id": "L09_073",
+          "hanzi": "刚",
+          "pinyin": "gāng",
+          "meaning_kr": "막, 방금",
+          "example": {
+            "text": "我刚到家。",
+            "pinyin": "Wǒ gāng dào jiā.",
+            "meaning_kr": "나는 방금 집에 도착했다."
+          }
+        },
+        {
+          "word_id": "L09_074",
+          "hanzi": "事情",
+          "pinyin": "shìqing",
+          "meaning_kr": "일, 사건",
+          "example": {
+            "text": "这件事情我知道了。",
+            "pinyin": "Zhè jiàn shìqing wǒ zhīdào le.",
+            "meaning_kr": "이 일은 내가 알게 되었다."
+          }
+        },
+        {
+          "word_id": "L09_075",
+          "hanzi": "以后",
+          "pinyin": "yǐhòu",
+          "meaning_kr": "이후, 나중",
+          "example": {
+            "text": "从那以后，他每天都来。",
+            "pinyin": "Cóng nà yǐhòu, tā měitiān dōu lái.",
+            "meaning_kr": "그 이후로 그는 매일 온다."
+          }
+        },
+        {
+          "word_id": "L09_076",
+          "hanzi": "更加",
+          "pinyin": "gèngjiā",
+          "meaning_kr": "더욱, 한층 더",
+          "example": {
+            "text": "听了老师的话，他更加努力了。",
+            "pinyin": "Tīng le lǎoshī de huà, tā gèngjiā nǔlì le.",
+            "meaning_kr": "선생님 말씀을 듣고 그는 더욱 노력했다."
+          }
+        },
+        {
+          "word_id": "L09_077",
+          "hanzi": "努力",
+          "pinyin": "nǔlì",
+          "meaning_kr": "노력하다, 열심히 하다",
+          "example": {
+            "text": "他学习非常努力。",
+            "pinyin": "Tā xuéxí fēicháng nǔlì.",
+            "meaning_kr": "그는 매우 열심히 공부한다."
+          }
+        },
+        {
+          "word_id": "L09_078",
+          "hanzi": "再也不",
+          "pinyin": "zài yě bù",
+          "meaning_kr": "다시는 ~하지 않다",
+          "example": {
+            "text": "我再也不想去了。",
+            "pinyin": "Wǒ zài yě bù xiǎng qù le.",
+            "meaning_kr": "나는 이제 다시는 가고 싶지 않다."
+          }
+        }
+      ]
+    }
+  ]
+}
