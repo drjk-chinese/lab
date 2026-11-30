@@ -241,25 +241,41 @@
       "card_id": "G9",
       "title": "把A说成B",
       "structure": "주어 + 把 + A + 说成(了) + B",
-      "meaning": "'A를 B라고 (잘못) 말하다'라는 뜻. 成은 결과보어로 'A가 B로 바뀌다/되다'를 나타내며, 看成(~로 잘못 보다)·写成(~로 잘못 쓰다)처럼도 쓰인다.",
+      "meaning": "'A를 B로 말하다'라는 뜻. 成은 결과보어로 '(동작의 결과) A가 B로 되다'를 나타낸다. '잘못'이라는 의미 자체는 없고, 실수인지 아닌지는 문맥으로 판단한다(본문은 발음 실수의 문맥). 看成(~로 보다)·写成(~로 쓰다)·听成(~로 듣다)도 같은 구조이다.",
       "examples": [
         {
           "source": "text",
           "hanzi": "原来我把“或者”说成了“火车”。",
           "pinyin": "Yuánlái wǒ bǎ “huòzhě” shuōchéng le “huǒchē”.",
-          "meaning_kr": "알고 보니 내가 ‘或者’를 ‘火车’라고 말했던 것이다."
+          "meaning_kr": "알고 보니 내가 ‘或者’를 ‘火车’로 말했던 것이다. (실수의 문맥)",
+          "usage": "실수"
         },
         {
           "source": "extra",
           "hanzi": "他把“四”说成了“十”。",
           "pinyin": "Tā bǎ “sì” shuōchéng le “shí”.",
-          "meaning_kr": "그는 ‘四’를 ‘十’라고 말했다."
+          "meaning_kr": "그는 ‘四’를 ‘十’로 말했다. (실수의 문맥)",
+          "usage": "실수"
+        },
+        {
+          "source": "extra",
+          "hanzi": "他总是把坏事说成好事。",
+          "pinyin": "Tā zǒngshì bǎ huàishì shuōchéng hǎoshì.",
+          "meaning_kr": "그는 늘 나쁜 일을 좋은 일로 말한다.",
+          "usage": "실수 아님(포장·왜곡)"
+        },
+        {
+          "source": "extra",
+          "hanzi": "大家都把他说成英雄。",
+          "pinyin": "Dàjiā dōu bǎ tā shuōchéng yīngxióng.",
+          "meaning_kr": "모두들 그를 영웅으로 말한다.",
+          "usage": "실수 아님(평가)"
         },
         {
           "source": "extra",
           "hanzi": "我把“己”写成了“已”。",
           "pinyin": "Wǒ bǎ “jǐ” xiěchéng le “yǐ”.",
-          "meaning_kr": "나는 ‘己’를 ‘已’로 잘못 썼다.",
+          "meaning_kr": "나는 ‘己’를 ‘已’로 썼다. (실수의 문맥)",
           "usage": "写成"
         }
       ]

@@ -120,7 +120,7 @@
       ],
       "patternsFocus": true,
       "patterns": [
-        { "text": "把A说成B", "explanation": "A를 B라고 말하다(잘못 말하다)" },
+        { "text": "把A说成B", "explanation": "A를 B로 말하다 ('잘못'의 의미는 문맥에서 나옴 — 본문은 발음 실수)" },
         { "text": "又是…又是…", "explanation": "~이고 또 ~이다 (중복·지속)" },
         { "text": "可+동사+的", "explanation": "~할 만하다" },
         { "text": "반어문 …呢？", "explanation": "사실은 반대 의미를 강조하는 수사의문문 (답을 요구하지 않음)" }
