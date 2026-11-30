@@ -48,8 +48,9 @@ requireEnv('SUPABASE_SERVICE_ROLE_KEY', SUPABASE_SERVICE_ROLE_KEY)
 // Words eleven_multilingual_v2 keeps mispronouncing even with
 // language_code 'zh' and spacing tricks (汉语 came out as "yìyǔ"). Each is
 // swapped for a same-sound spelling in the text sent to TTS only; the
-// on-screen hanzi is untouched. 汗 is read hàn, identical to 汉.
-const TTS_REPLACEMENTS = [['汉语', '汗语']]
+// on-screen hanzi is untouched. 旱 has only one reading (hàn, 4th tone),
+// unlike 汗 which the model sometimes read hán (as in 可汗).
+const TTS_REPLACEMENTS = [['汉语', '旱语']]
 
 function applyTtsReplacements(text) {
   return TTS_REPLACEMENTS.reduce((t, [from, to]) => t.split(from).join(to), text)
