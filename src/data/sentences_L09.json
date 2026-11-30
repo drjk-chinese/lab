@@ -12,7 +12,7 @@
           "hanzi": "我开始学汉语是在北京语言学院，现在叫北京语言大学。",
           "pinyin": "Wǒ kāishǐ xué Hànyǔ shì zài Běijīng Yǔyán Xuéyuàn, xiànzài jiào Běijīng Yǔyán Dàxué.",
           "meaning_kr": "내가 중국어를 배우기 시작한 곳은 베이징어언학원으로, 지금은 베이징어언대학이라고 부른다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S1_01.mp3",
           "grammar_card_ids": [
             "G1"
           ],
@@ -23,7 +23,7 @@
           "hanzi": "我们班有15个留学生，来自不同的国家。",
           "pinyin": "Wǒmen bān yǒu shíwǔ ge liúxuéshēng, láizì bùtóng de guójiā.",
           "meaning_kr": "우리 반에는 각각 다른 나라에서 온 15명의 유학생이 있다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S1_02.mp3",
           "grammar_card_ids": [],
           "confirmed": true,
           "tts_text": "我们班有十五个留学生，来自不同的国家。"
@@ -33,7 +33,7 @@
           "hanzi": "在班里，比起别的同学来，我的汉语还不错。",
           "pinyin": "Zài bānli, bǐqǐ bié de tóngxué lái, wǒ de Hànyǔ hái búcuò.",
           "meaning_kr": "반에서 다른 친구들과 비교하면 내 중국어는 꽤 괜찮은 편이었다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S1_03.mp3",
           "grammar_card_ids": [
             "G1",
             "G2"
@@ -51,7 +51,7 @@
           "hanzi": "上课的时候老师常常表扬我，还对我说，下课的时候应该多跟中国人说话。",
           "pinyin": "Shàngkè de shíhou lǎoshī chángcháng biǎoyáng wǒ, hái duì wǒ shuō, xiàkè de shíhou yīnggāi duō gēn Zhōngguórén shuōhuà.",
           "meaning_kr": "수업 시간에 선생님은 자주 나를 칭찬하셨고, 또 수업이 끝나면 중국인과 많이 이야기해야 한다고 말씀하셨다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S2_01.mp3",
           "grammar_card_ids": [
             "G3"
           ],
@@ -62,7 +62,7 @@
           "hanzi": "每次听到老师的表扬，我心里都很高兴，也有点儿骄傲。",
           "pinyin": "Měi cì tīngdào lǎoshī de biǎoyáng, wǒ xīnli dōu hěn gāoxìng, yě yǒudiǎnr jiāo'ào.",
           "meaning_kr": "선생님의 칭찬을 들을 때마다 나는 마음속으로 무척 기뻤고, 조금 우쭐하기도 했다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S2_02.mp3",
           "grammar_card_ids": [],
           "confirmed": true
         },
@@ -71,7 +71,7 @@
           "hanzi": "我真的觉得自己的汉语很不错了，就想去找中国人说话，试试自己的汉语水平。",
           "pinyin": "Wǒ zhēn de juéde zìjǐ de Hànyǔ hěn búcuò le, jiù xiǎng qù zhǎo Zhōngguórén shuōhuà, shìshi zìjǐ de Hànyǔ shuǐpíng.",
           "meaning_kr": "나는 정말로 내 중국어가 꽤 괜찮아졌다고 생각해서, 중국인을 찾아가 이야기하며 내 중국어 실력을 시험해 보고 싶었다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S2_03.mp3",
           "grammar_card_ids": [],
           "confirmed": true
         }
@@ -86,7 +86,7 @@
           "hanzi": "有一天，我想到商店去买东西，也想跟中国人说说话。",
           "pinyin": "Yǒu yì tiān, wǒ xiǎng dào shāngdiàn qù mǎi dōngxi, yě xiǎng gēn Zhōngguórén shuōshuo huà.",
           "meaning_kr": "어느 날, 나는 상점에 가서 물건을 사고, 중국인과 이야기도 좀 나눠 보고 싶었다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S3_01.mp3",
           "grammar_card_ids": [],
           "confirmed": true
         },
@@ -95,7 +95,7 @@
           "hanzi": "我一走进商店就对售货员说：“你们好！”",
           "pinyin": "Wǒ yì zǒujìn shāngdiàn jiù duì shòuhuòyuán shuō: “Nǐmen hǎo!”",
           "meaning_kr": "나는 상점에 들어서자마자 판매원에게 “안녕하세요!”라고 말했다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S3_02.mp3",
           "grammar_card_ids": [
             "G4"
           ],
@@ -106,7 +106,7 @@
           "hanzi": "一位售货员惊讶地说了一句：“哟，你的汉语说得不错。”",
           "pinyin": "Yí wèi shòuhuòyuán jīngyà de shuō le yí jù: “Yō, nǐ de Hànyǔ shuō de búcuò.”",
           "meaning_kr": "한 판매원이 놀라며 말했다. “어머, 중국어를 잘하시네요.”",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S3_03.mp3",
           "grammar_card_ids": [],
           "confirmed": true
         },
@@ -115,7 +115,7 @@
           "hanzi": "我说：“不，不，我的汉语不好，马马虎虎。”",
           "pinyin": "Wǒ shuō: “Bù, bù, wǒ de Hànyǔ bù hǎo, mǎmahūhū.”",
           "meaning_kr": "나는 “아니요, 아니에요. 제 중국어는 잘 못해요, 그저 그래요.”라고 말했다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S3_04.mp3",
           "grammar_card_ids": [],
           "confirmed": true
         },
@@ -124,7 +124,7 @@
           "hanzi": "虽然这样说，但是我的心里还是特别高兴。",
           "pinyin": "Suīrán zhèyàng shuō, dànshì wǒ de xīnli háishi tèbié gāoxìng.",
           "meaning_kr": "비록 이렇게 말했지만, 내 마음은 그래도 무척 기뻤다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S3_05.mp3",
           "grammar_card_ids": [
             "G5"
           ],
@@ -141,7 +141,7 @@
           "hanzi": "另一位售货员问我：“你要什么？”",
           "pinyin": "Lìng yí wèi shòuhuòyuán wèn wǒ: “Nǐ yào shénme?”",
           "meaning_kr": "다른 판매원이 나에게 “무엇이 필요하세요?”라고 물었다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S4_01.mp3",
           "grammar_card_ids": [],
           "confirmed": true
         },
@@ -150,7 +150,7 @@
           "hanzi": "“我买‘纸火车笔’。”我回答说。",
           "pinyin": "“Wǒ mǎi ‘zhǐ huǒchē bǐ’.” Wǒ huídá shuō.",
           "meaning_kr": "“저는 ‘종이 기차 펜’을 사려고요.” 나는 대답했다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S4_02.mp3",
           "grammar_card_ids": [],
           "confirmed": true
         },
@@ -159,7 +159,7 @@
           "hanzi": "“什么？什么叫‘纸火车笔’？你是不是想到火车站去呀？”",
           "pinyin": "“Shénme? Shénme jiào ‘zhǐ huǒchē bǐ’? Nǐ shì bu shì xiǎng dào huǒchēzhàn qù ya?”",
           "meaning_kr": "“뭐라고요? ‘종이 기차 펜’이 뭐예요? 기차역에 가고 싶은 거예요?”",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S4_03.mp3",
           "grammar_card_ids": [
             "G7"
           ],
@@ -170,7 +170,7 @@
           "hanzi": "听到她的话，周围的人也走了过来。",
           "pinyin": "Tīngdào tā de huà, zhōuwéi de rén yě zǒu le guòlái.",
           "meaning_kr": "그녀의 말을 듣고 주위에 있던 사람들도 다가왔다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S4_04.mp3",
           "grammar_card_ids": [
             "G6"
           ],
@@ -181,7 +181,7 @@
           "hanzi": "有一个年轻人问我：“你要什么？”",
           "pinyin": "Yǒu yí ge niánqīngrén wèn wǒ: “Nǐ yào shénme?”",
           "meaning_kr": "한 젊은이가 나에게 “무엇이 필요하세요?”라고 물었다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S4_05.mp3",
           "grammar_card_ids": [],
           "confirmed": true
         },
@@ -190,7 +190,7 @@
           "hanzi": "我看到他们没听懂我的话，不敢再说了，忙问他：“你会不会说英语呀？”",
           "pinyin": "Wǒ kàndào tāmen méi tīngdǒng wǒ de huà, bù gǎn zài shuō le, máng wèn tā: “Nǐ huì bu huì shuō Yīngyǔ ya?”",
           "meaning_kr": "나는 그들이 내 말을 알아듣지 못한 것을 보고 감히 더 말하지 못하고, 서둘러 그에게 “영어 할 줄 아세요?”라고 물었다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S4_06.mp3",
           "grammar_card_ids": [
             "G7"
           ],
@@ -201,7 +201,7 @@
           "hanzi": "他点点头。",
           "pinyin": "Tā diǎndian tóu.",
           "meaning_kr": "그는 고개를 끄덕였다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S4_07.mp3",
           "grammar_card_ids": [],
           "confirmed": true
         }
@@ -216,7 +216,7 @@
           "hanzi": "我用英语说了我的意思，他笑着给我解释，原来我把“或者”说成了“火车”，怪不得售货员听不懂呢。",
           "pinyin": "Wǒ yòng Yīngyǔ shuō le wǒ de yìsi, tā xiàozhe gěi wǒ jiěshì, yuánlái wǒ bǎ “huòzhě” shuōchéng le “huǒchē”, guàibude shòuhuòyuán tīng bu dǒng ne.",
           "meaning_kr": "나는 영어로 내 생각을 말했고, 그는 웃으며 내게 설명해 주었다. 알고 보니 내가 ‘或者(또는)’를 ‘火车(기차)’로 말했던 것이다. 어쩐지 판매원이 못 알아듣더라니.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S5_01.mp3",
           "grammar_card_ids": [
             "G8",
             "G9"
@@ -228,7 +228,7 @@
           "hanzi": "还有，“或者”这个词用得也不对，应该用“和”。",
           "pinyin": "Háiyǒu, “huòzhě” zhè ge cí yòng de yě bú duì, yīnggāi yòng “hé”.",
           "meaning_kr": "게다가 ‘或者’라는 단어도 잘못 썼는데, ‘和’를 써야 했다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S5_02.mp3",
           "grammar_card_ids": [
             "G10"
           ],
@@ -239,7 +239,7 @@
           "hanzi": "哎呀，只有六个字的一句话，又是发音的错误，又是语法的错误，我还有什么可骄傲的呢？",
           "pinyin": "Āiyā, zhǐyǒu liù ge zì de yí jù huà, yòu shì fāyīn de cuòwù, yòu shì yǔfǎ de cuòwù, wǒ hái yǒu shénme kě jiāo'ào de ne?",
           "meaning_kr": "아이고, 겨우 여섯 글자밖에 안 되는 한 마디에 발음도 틀리고 어법도 틀렸으니, 내가 무슨 자랑할 만한 게 있겠는가?",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S5_03.mp3",
           "grammar_card_ids": [
             "G11",
             "G12"
@@ -257,7 +257,7 @@
           "hanzi": "我忙对售货员说：“对不起，对不起”，又向那个年轻人说“谢谢，谢谢”，然后很快地跑出了商店。",
           "pinyin": "Wǒ máng duì shòuhuòyuán shuō: “duìbuqǐ, duìbuqǐ”, yòu xiàng nà ge niánqīngrén shuō “xièxie, xièxie”, ránhòu hěn kuài de pǎochū le shāngdiàn.",
           "meaning_kr": "나는 서둘러 판매원에게 “죄송합니다, 죄송합니다”라고 하고, 또 그 젊은이에게 “고맙습니다, 고맙습니다”라고 말한 뒤 재빨리 상점을 뛰쳐나왔다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S6_01.mp3",
           "grammar_card_ids": [],
           "confirmed": true
         },
@@ -266,7 +266,7 @@
           "hanzi": "这是我刚学汉语时的事情。",
           "pinyin": "Zhè shì wǒ gāng xué Hànyǔ shí de shìqing.",
           "meaning_kr": "이것은 내가 중국어를 막 배우기 시작했을 때의 일이다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S6_02.mp3",
           "grammar_card_ids": [],
           "confirmed": true
         },
@@ -275,7 +275,7 @@
           "hanzi": "从那以后我更加努力地学习，再也不敢骄傲了。",
           "pinyin": "Cóng nà yǐhòu wǒ gèngjiā nǔlì de xuéxí, zài yě bù gǎn jiāo'ào le.",
           "meaning_kr": "그 후로 나는 더욱 열심히 공부했고, 다시는 감히 우쭐대지 않았다.",
-          "audio_url": null,
+          "audio_url": "https://mwstlszhhefxoqzikoqj.supabase.co/storage/v1/object/public/audio/L09/L09_S6_03.mp3",
           "grammar_card_ids": [
             "G13"
           ],
